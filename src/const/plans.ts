@@ -17,7 +17,7 @@ export const PLANS = [
     <!-- Starter -->
     <div class="rounded-xl p-4 text-left ring ring-neutral-700">
 
-      <span class="inline-flex items-center rounded-full bg-neutral-200 px-2.5 py-1 text-xs font-semibold text-neutral-800">
+      <span class="inline-flex items-center rounded-full bg-neutral-200 px-2.5 py-1 text-xs font-black text-neutral-800">
         Starter
       </span>
 
@@ -44,7 +44,7 @@ export const PLANS = [
     <!-- Growth -->
     <div class="rounded-xl p-4 text-left ring ring-neutral-700">
 
-      <span class="inline-flex items-center rounded-full bg-neutral-200 px-2.5 py-1 text-xs font-semibold text-neutral-800">
+      <span class="inline-flex items-center rounded-full bg-neutral-200 px-2.5 py-1 text-xs font-black text-neutral-800">
         Growth
       </span>
 
@@ -71,7 +71,7 @@ export const PLANS = [
     <!-- Pro -->
     <div class="rounded-xl p-4 text-left ring ring-neutral-700">
 
-      <span class="inline-flex items-center rounded-full bg-neutral-200 px-2.5 py-1 text-xs font-semibold text-neutral-800">
+      <span class="inline-flex items-center rounded-full bg-neutral-200 px-2.5 py-1 text-xs font-black text-neutral-800">
         Pro
       </span>
 
@@ -100,50 +100,52 @@ export const PLANS = [
   <br>
 
   <!-- YouTube video editing -->
-  <div class="rounded-xl p-5 text-left ring ring-neutral-700">
+  <!-- YouTube monthly plan -->
+<div class="relative rounded-xl p-5 text-left ring ring-neutral-700">
 
-    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5">
 
-      <div class="flex-1">
+  <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
 
-        <span class="inline-flex items-center rounded-full bg-neutral-200 px-2.5 py-1 text-xs font-semibold text-neutral-800">
-          YouTube
-        </span>
+    <!-- Content -->
+    <div class="flex-1">
 
-        <h3 class="mt-3 text-xl font-bold text-white">
-          Long-form video editing
-        </h3>
+      <span class="inline-flex items-center rounded-full bg-neutral-200 px-2.5 py-1 text-xs font-black text-red-800">
+        YouTube · Monthly
+      </span>
 
-        <p class="mt-2 text-sm text-neutral-300">
-          Professional editing for YouTube creators, brands and businesses.
-          Dynamic cuts, transitions, subtitles, music, sound effects,
-          color correction and motion graphics.
-        </p>
-
-        <p class="mt-3 text-sm text-neutral-400">
-          Videos up to 10–15 minutes. Longer or more complex projects
-          are quoted separately.
-        </p>
-
+      <div class="mt-4">
+        <strong class="text-4xl text-white">20</strong>
+        <p class="text-sm font-bold text-white">HOURS / MONTH</p>
       </div>
 
-      <div class="md:min-w-[180px] md:text-right">
+      <p class="mt-4 max-w-2xl text-sm text-neutral-300">
+        Monthly editing pack dedicated to YouTube long-form content.
+        Ideal for creators and brands producing recurring content.
+      </p>
 
-        <strong class="text-3xl text-white">USD $100</strong>
+      <p class="mt-3 text-sm text-neutral-400">
+        Editing time can be distributed according to the requirements
+        of each video and project.
+      </p>
 
-        <p class="mt-1 text-sm text-neutral-400">
-          ARS $156.500
-        </p>
+    </div>
 
-        <p class="mt-2 text-xs text-neutral-500">
-          Per video
-        </p>
+    <!-- Price -->
+    <div class="md:min-w-[190px] md:text-right">
 
-      </div>
+      <strong class="text-3xl text-white">
+        USD $440
+      </strong>
+
+      <p class="mt-1 text-sm text-neutral-400">
+        ARS $700.000 / month
+      </p>
 
     </div>
 
   </div>
+
+</div>
 
   <br>
 
