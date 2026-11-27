@@ -130,7 +130,7 @@ export const PROJECTS = [
     image: "/images/projects/reel_demo.png",
     type: "Reel",
     path: "/videos/reel_demo.mp4",
-    status: 'New',
+    // status: 'New',
     description:
       "This is a demo roll for UGC content for social media, I created this video with CapCut",
   },
@@ -142,8 +142,20 @@ export const PROJECTS = [
     image: "/images/projects/podcast_chris_wills.png",
     type: "Reel",
     path: "/videos/podcast_chris_will_bryan.mp4",
-    status: 'New',
+    // status: 'New',
     description:
       "This reel is from a part of a podcast, the edition was made with capcut",
+  },
+  {
+    id: 15,
+    name: "Reel - Real Estate",
+    year: 2025,
+    software: ["CapCut", "Motion Graphics"],
+    image: "/images/projects/real_estate_cover.png",
+    type: "Reel",
+    path: "/videos/real_estate.mp4",
+    status: 'New',
+    description:
+      "This movie is based on a short video about real estate, I used the capcut software together with Claude to generate motion graphics for the card with my personal brand username.",
   },
 ];
