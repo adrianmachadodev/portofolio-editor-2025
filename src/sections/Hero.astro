@@ -1,8 +1,3 @@
----
-
----
-
-
 
 <section
   id="hero"
@@ -11,9 +6,7 @@
   <div class="relative w-full max-w-7xl mx-auto px-6 lg:px-12 py-24">
 
     <!-- Location -->
-    <div class="flex items-center gap-3 mb-16">
-      <span class="text-xl">🇦🇷</span>
-
+    <div class="flex items-center gap-3 mb-16 hero-enter-down">
       <span class="text-xs font-medium uppercase tracking-[0.22em] text-neutral-400">
         Based in Argentina
       </span>
@@ -31,18 +24,18 @@
       <!-- Left column -->
       <div>
 
-        <p class="text-sm uppercase tracking-[0.25em] text-neutral-500 mb-6">
+        <p class="text-sm uppercase tracking-[0.25em] text-neutral-500 mb-6 hero-enter hero-delay-1">
           Hi, I'm Adrián
         </p>
 
         <h1
-          class="text-[clamp(4.5rem,10vw,9rem)] leading-[0.82] font-black tracking-[-0.07em] text-white uppercase"
+          class="text-[clamp(4.5rem,10vw,9rem)] leading-[0.82] font-black tracking-[-0.07em] text-white uppercase hero-enter hero-delay-1"
         >
           Video
           <span class="block text-neutral-500">Editor.</span>
         </h1>
 
-        <div class="mt-8 flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.18em] text-neutral-400">
+        <div class="mt-8 flex flex-wrap items-center gap-3 text-xs uppercase tracking-[0.18em] text-neutral-400 hero-enter hero-delay-2">
           <span>Short-form</span>
           <span class="text-neutral-700">/</span>
           <span>YouTube</span>
@@ -50,15 +43,15 @@
           <span>AI Content</span>
         </div>
 
-        <!-- Original description -->
-        <p class="mt-9 max-w-xl text-[20px] text-[#B5B5C3] italic">
+        <!-- Description -->
+        <p class="mt-9 max-w-xl text-[20px] text-[#B5B5C3] italic hero-enter hero-delay-3">
           I create videos that grow your brand through <strong>bold</strong>, <strong
             >dopamine-driven editing.</strong
           >
         </p>
 
         <!-- CTA -->
-        <div class="mt-10 flex flex-wrap items-center gap-5">
+        <div class="mt-10 flex flex-wrap items-center gap-5 hero-enter hero-delay-4">
 
           <a
             href="/projects"
@@ -88,10 +81,68 @@
           </span>
 
         </div>
+
+        <!-- Experience statistics -->
+        <!-- <div class="grid grid-cols-3 gap-3 sm:gap-4 mt-14 max-w-xl hero-enter hero-delay-5">
+
+          Active clients
+          <div class="border-t border-neutral-700 pt-5">
+            <div class="flex items-center gap-2">
+              <p class="text-4xl sm:text-5xl font-black tracking-tight text-white">
+                00
+              </p>
+
+              <span class="relative flex size-2.5">
+                <span class="absolute inline-flex size-full rounded-full bg-green-400 opacity-75 animate-ping"></span>
+                <span class="relative inline-flex size-2.5 rounded-full bg-green-500"></span>
+              </span>
+            </div>
+
+            <p class="mt-3 text-[10px] sm:text-xs uppercase tracking-[0.12em] text-neutral-400">
+              Active Clients
+            </p>
+
+            <p class="mt-1 text-[10px] text-neutral-600">
+              Currently working
+            </p>
+          </div>
+
+          Collaborations
+          <div class="border-t border-neutral-700 pt-5">
+            <p class="text-4xl sm:text-5xl font-black tracking-tight text-white">
+              02<span class="text-neutral-600">+</span>
+            </p>
+
+            <p class="mt-3 text-[10px] sm:text-xs uppercase tracking-[0.12em] text-neutral-400">
+              Collaborations
+            </p>
+
+            <p class="mt-1 text-[10px] text-neutral-600">
+              Agencies & Brands
+            </p>
+          </div>
+
+          Experience
+          <div class="border-t border-neutral-700 pt-5">
+            <p class="text-4xl sm:text-5xl font-black tracking-tight text-white">
+              03<span class="text-neutral-600">+</span>
+            </p>
+
+            <p class="mt-3 text-[10px] sm:text-xs uppercase tracking-[0.12em] text-neutral-400">
+              Years
+            </p>
+
+            <p class="mt-1 text-[10px] text-neutral-600">
+              Of experience
+            </p>
+          </div>
+
+        </div> -->
+
       </div>
 
       <!-- Right column: Editing tools -->
-      <div class="relative">
+      <div class="relative hero-enter-left hero-delay-3">
 
         <div class="rounded-2xl border border-neutral-800 bg-neutral-900/40 p-6 md:p-8">
 
@@ -107,8 +158,6 @@
           </div>
 
           <div class="space-y-3">
-
-            
 
             <!-- Premiere Pro -->
             <div class="flex items-center gap-4 rounded-xl border border-neutral-800 bg-neutral-900/70 p-4 transition-colors hover:bg-neutral-800">
@@ -220,10 +269,9 @@
 
     </div>
 
-  
-
-     <div
-      class="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-2"
+    <!-- Scroll indicator -->
+    <div
+      class="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-2 hero-enter hero-delay-6"
     >
       <span class="text-[9px] uppercase tracking-[0.25em] text-neutral-600">
         Scroll
@@ -247,8 +295,4 @@
     </div>
 
   </div>
-
-  </div>
 </section>
-
-

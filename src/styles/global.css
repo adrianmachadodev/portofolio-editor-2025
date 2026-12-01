@@ -76,3 +76,73 @@ backdrop-filter: blur(3.4px);
 -webkit-backdrop-filter: blur(3.4px);
 border: 1px solid rgba(255, 255, 255, 0.3);
 }
+
+
+/* HERO ANIMATIONS */
+
+@keyframes hero-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-fade-down {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-fade-left {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.hero-enter {
+  opacity: 0;
+  animation: hero-fade-up 0.8s ease-out forwards;
+}
+
+.hero-enter-down {
+  opacity: 0;
+  animation: hero-fade-down 0.7s ease-out forwards;
+}
+
+.hero-enter-left {
+  opacity: 0;
+  animation: hero-fade-left 0.9s ease-out forwards;
+}
+
+/* Staggered delays */
+.hero-delay-1 { animation-delay: 0.15s; }
+.hero-delay-2 { animation-delay: 0.3s; }
+.hero-delay-3 { animation-delay: 0.45s; }
+.hero-delay-4 { animation-delay: 0.6s; }
+.hero-delay-5 { animation-delay: 0.75s; }
+.hero-delay-6 { animation-delay: 0.9s; }
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .hero-enter,
+  .hero-enter-down,
+  .hero-enter-left {
+    opacity: 1;
+    animation: none;
+    transform: none;
+  }
+}
