@@ -3,7 +3,7 @@ export const EXPERIENCE = [
     title: "Video Editor",
     company: "WayFarer",
     url: "https://www.instagram.com/wayfarerarg/",
-    date: "Oct.2026 - present",
+    date: "Oct.2026 - Nov. 2026",
     description: `Video editing and post-production for Instagram and YouTube using CapCut and other editing tools.
     Full-length YouTube video editing, focusing on cuts, transitions, pacing, and audio synchronization.
     Selection and editing of highlights from long-form videos to create engaging Instagram Reels.

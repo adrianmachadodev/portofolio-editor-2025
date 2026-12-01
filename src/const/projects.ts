@@ -156,6 +156,6 @@ export const PROJECTS = [
     path: "/videos/real_estate.mp4",
     status: 'New',
     description:
-      "This movie is based on a short video about real estate, I used the capcut software together with Claude to generate motion graphics for the card with my personal brand username.",
+      "This reel is based on a short video about real estate, I used the capcut software together with Claude to generate motion graphics for the card with my personal brand username.",
   },
 ];
