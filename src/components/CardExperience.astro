@@ -5,10 +5,12 @@ interface Props {
   date: string;
   description: string;
   url: any;
+  companyLogo:any;
 }
 
-const { title, company, date, description, url } = Astro.props;
+const { title, company, date, description, url, companyLogo} = Astro.props;
 ---
+
 
 <article
   class="w-full min-h-32 bg-radial-[at_50%_200%] from-[#343a40] to-neutral-900 to-80% p-3 rounded-[10px] border-b border-b-neutral-600"
@@ -17,7 +19,21 @@ const { title, company, date, description, url } = Astro.props;
     class="w-full min-h-8 flex flex-col sm:flex-row sm:justify-center sm:items-center"
   >
     <div class="flex-3 min-h-8 flex items-center gap-3">
-      <div class="flex flex-col sm:justify-center">
+
+      <!-- Company logo -->
+      <div
+        class="size-14 shrink-0 rounded overflow-hidden border border-neutral-700 bg-neutral-800 flex items-center justify-center"
+      >
+        <img
+          src={companyLogo}
+          alt={`${company} logo`}
+          class="w-full h-full object-cover"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Title and company -->
+      <div class="flex flex-col sm:justify-center min-w-0">
         <h3 class="font-black text-white text-2xl">{title}</h3>
 
         <a
@@ -34,8 +50,7 @@ const { title, company, date, description, url } = Astro.props;
 
           <!-- External link -->
           {
-            url &&
-            (
+            url && (
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="14"
@@ -58,11 +73,12 @@ const { title, company, date, description, url } = Astro.props;
       </div>
     </div>
 
+    <!-- Date -->
     <div
-      class="w-full sm:w-auto flex justify-start sm:justify-end items-center mt-3"
+      class="w-full sm:w-auto flex justify-start sm:justify-end items-center mt-3 sm:mt-0"
     >
       <span
-        class="text-white ring ring-neutral-400 rounded-full flex items-center p-4 text-[14px]"
+        class="text-white ring ring-neutral-400 rounded-full flex items-center px-4 text-[14px]"
         style="height: 30px;"
       >
         {date}
@@ -70,9 +86,11 @@ const { title, company, date, description, url } = Astro.props;
     </div>
   </div>
 
+  <!-- Description -->
   <div class="w-full min-h-8 text-[#B5B5C3] mt-3">
     <p class="text-[14px]">
       {description}
     </p>
   </div>
 </article>
+
