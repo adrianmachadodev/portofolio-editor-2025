@@ -12,7 +12,7 @@ export const EXPERIENCE = [
     Consistent production of audiovisual content for multiple digital platforms.`,
   },
   {
-    title: "Content Creator (Video + IA)",
+    title: "AI Visual Creator",
     company: "Software Factory AI | Autos IA",
     url: "https://www.instagram.com/autosia.ar/",
     date: "Apr. 2026 - Oct.2026",
