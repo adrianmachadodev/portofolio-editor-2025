@@ -9,7 +9,7 @@ import { EXPERIENCE } from "../const/experience";
   style="padding: 10px; margin-top: 10px;"
 >
   <h2 class="text-2xl uppercase font-black text-white">Experience</h2>
-  <div class="grid grid-rows-3 gap-3">
+  <div class="grid grid-cols-1 gap-3">
     {
       EXPERIENCE.map((item) => (
         <CardExperience
@@ -19,6 +19,7 @@ import { EXPERIENCE } from "../const/experience";
           date={item.date}
           url={item.url}
           companyLogo={item.companyLogo}
+          status={item.status}
         />
       ))
     }
