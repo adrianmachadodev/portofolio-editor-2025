@@ -7,7 +7,7 @@ export const EXPERIENCE = [
     companyLogo:'https://instagram.fmdq3-1.fna.fbcdn.net/v/t51.82787-19/515054162_18317513683233199_7339861001589318593_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=GFIasx6v6UGArhNBAMFjeVSxbNxlbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=A1inww3Ed-UQ7kNvwHlDyVK&_nc_oc=AdqivhKYE2TNHrIo-difCjkRgJS25PX71ZeeUS1x6M3lIduu9ucRy0GVjFvKtKi0El3Pu3lrq3sP1OA-MurnVnPv&_nc_zt=24&_nc_ht=instagram.fmdq3-1.fna&_nc_gid=b6R8KsodW2hLqcoym-CgGA&_nc_ss=7b7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWqr1nVVuOOzIxGkL8xs0_MGZjNwEiLHVgdVVCoZAkBqw&oe=6B23AE5F',
     date: "Dec. 2026 - Present",
     description: `Currently I work as a freelance video editor, where I edit content in 9:16 format, organic content or content generated with artificial intelligence.
-I work with two accounts like <strong>@unite.mx.</strong> and <strong>@intia.hub</strong> where I use motion graphics, animated subtitles, transitions and dynamic editing.`,
+I work with two accounts like <strong class="underline"><a href="https://www.instagram.com/unite.mx.u/" target="_blank">@unite.mx.u</a></strong> and <strong class="underline"><a href="https://www.instagram.com/intia.hub/" target="_blank">@intia.hub</a></strong> where I use motion graphics, animated subtitles, transitions and dynamic editing.`,
   },
   {
     title: "Video Editor",
