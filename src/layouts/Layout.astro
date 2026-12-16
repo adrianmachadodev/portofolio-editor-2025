@@ -11,15 +11,15 @@ import Footer from "../sections/Footer.astro";
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <link
-      rel="icon"
-      type="image"
-      href="/logo/favicon/favicon-96x96.png"
-      sizes="26x26"
+    rel="icon"
+    type="image"
+    href="/logo/favicon/favicon-96x96.png"
+    sizes="26x26"
     />
     <meta name="generator" content={Astro.generator} />
     <meta
-      name="description"
-      content="Portfolio about Adrián Machado such as video editor short-form with premiere pro"
+    name="description"
+    content="Portfolio about Adrián Machado such as video editor short-form with premiere pro"
     />
     <title>Web N' Fx - Video Editor & Web Developer</title>
     <ClientRouter />
@@ -27,6 +27,7 @@ import Footer from "../sections/Footer.astro";
   <body class=" max-w-[5000px]">
     <Header />
     <main class="mx-auto flex w-full flex-col gap-8 lg:flex-row">
+      <div id="cursor" aria-hidden="true"></div>
       <section class="w-full flex-1">
         <slot />
       </section>
@@ -42,4 +43,67 @@ import Footer from "../sections/Footer.astro";
     width: 100%;
     height: 100%;
   }
+
+  #cursor {
+    --size: 32px;              /* tamaño del círculo */
+    --delay: 0.15s;            /* retraso al seguir el mouse */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: var(--size);
+    height: var(--size);
+    margin: calc(var(--size) / -2) 0 0 calc(var(--size) / -2);
+    border-radius: 50%;
+    background: transparent;
+    border: 2px solid #fff;     /* grosor del borde */
+    box-sizing: border-box;
+    mix-blend-mode: difference; /* se invierte según el fondo */
+    pointer-events: none;       /* no bloquea los clics */
+    z-index: 9999;
+    opacity: 0;
+    transition: translate var(--delay, 0.15s) ease-out, width 0.2s, height 0.2s, margin 0.2s, opacity 0.2s;
+  }
+
+  #cursor.visible { opacity: 1; }
+  #cursor.hover { --size: 56px; }
+
+  .cursor-custom,
+  .cursor-custom * { cursor: none !important; }
+
+  /* En campos de texto se mantiene el cursor normal */
+  .cursor-custom :is(input, textarea, [contenteditable="true"]) {
+    cursor: text !important;
+  }
+
+  /* En pantallas táctiles no se muestra */
+  @media not all and (pointer: fine) {
+    #cursor { display: none; }
+  }
 </style>
+
+
+<script>
+  if (window.matchMedia("(pointer: fine)").matches) {
+    const root = document.documentElement;
+    const get = () => document.getElementById("cursor");
+    const activar = () => root.classList.add("cursor-custom");
+
+    activar();
+    // Por si usás las transiciones de Astro (<ClientRouter />)
+    document.addEventListener("astro:after-swap", activar);
+
+    document.addEventListener("pointermove", (e) => {
+      const cursor = get();
+      if (!cursor) return;
+      cursor.style.translate = `${e.clientX}px ${e.clientY}px`;
+      cursor.classList.add("visible");
+    });
+
+    document.addEventListener("pointerover", (e) => {
+      const clickeable = (e.target as Element).closest("a, button, [role='button']");
+      get()?.classList.toggle("hover", Boolean(clickeable));
+    });
+
+    root.addEventListener("pointerleave", () => get()?.classList.remove("visible"));
+  }
+</script>
